@@ -22,11 +22,13 @@ function About() {
           <div className="flex flex-col gap-4 text-center lg:text-left">
             <p className="text-xl font-semibold">Hello!</p>
             <p className="text-lg leading-relaxed">
-              My name is Zidane Ho and I'm currently studying for my B.S of
-              Computer Science at UC San Diego. In my spare time, you'd find me
-              building personal coding projects, going out to eat delicious
-              food, or playing videogames with friends. I enjoy working with
-              other like-minded people, so please feel free to contact me.
+              My name is Zidane Ho and I'm currently a 3rd year student studying
+              for my B.S of Computer Science degree at UC San Diego! In my spare
+              time, you'd find me building personal coding projects, going out
+              to eat delicious food, or playing videogames with friends. I enjoy
+              working with other like-minded people, so please feel free to
+              contact me. Currently, I am the director of competitions for ACM
+              AI and a student software engineer at IT Services at UCSD. 
             </p>
             <p className="text-lg">
               Below is a collection of experiences I would like to share in my

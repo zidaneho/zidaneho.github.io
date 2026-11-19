@@ -87,11 +87,13 @@ const Experience: React.FC<ExperienceProps> = ({
             </button>
 
             <div className="flex flex-col">
-              <img
-                src={imageUrl}
-                alt={title}
-                className="w-full aspect-video object-contain bg-hollow2/20 rounded-t-3xl"
-              />
+              <div className="px-10 pt-16">
+                <img
+                  src={imageUrl}
+                  alt={title}
+                  className="w-full aspect-video object-contain bg-hollow2/20 rounded-2xl"
+                />
+              </div>
               <div className="p-10 flex flex-col gap-6">
                 <div>
                   <h2 className="text-4xl font-black text-hollow4 mb-2">
