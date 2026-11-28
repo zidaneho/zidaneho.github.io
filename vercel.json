@@ -2,6 +2,10 @@
   "redirects": [
     { "source": "/cce120-voterguide", "destination": "/cce120-voterguide/", "permanent": false }
   ],
+  "rewrites": [
+    { "source": "/cce120-voterguide/", "destination": "https://cce120-voterguide.vercel.app/" },
+    { "source": "/cce120-voterguide/:path*", "destination": "https://cce120-voterguide.vercel.app/:path*" }
+  ],
   "headers": [
     {
       "source": "/cce120-voterguide/(.*)",
