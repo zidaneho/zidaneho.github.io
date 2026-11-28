@@ -1,0 +1,11 @@
+{
+  "redirects": [
+    { "source": "/cce120-voterguide", "destination": "/cce120-voterguide/", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/cce120-voterguide/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    }
+  ]
+}
