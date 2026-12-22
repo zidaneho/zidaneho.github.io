@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function About() {
   return (
     <div
@@ -25,10 +27,15 @@ function About() {
               My name is Zidane Ho and I'm currently a 3rd year student studying
               for my B.S of Computer Science degree at UC San Diego! In my spare
               time, you'd find me building personal coding projects, going out
-              to eat delicious food, or playing videogames with friends. I enjoy
-              working with other like-minded people, so please feel free to
-              contact me. Currently, I am the director of competitions for ACM
-              AI and a student software engineer at IT Services at UCSD. 
+              to eat delicious food, or playing videogames! If you are
+              interested in what I like to play, I have a personal game of the
+              year list{" "}
+              <Link to="/my-games" className="underline">
+                here.
+              </Link>{" "}
+              I enjoy working with other like-minded people, so please feel free
+              to contact me. Currently, I am the director of competitions for
+              ACM AI and a student software engineer at IT Services at UCSD.
             </p>
             <p className="text-lg">
               Below is a collection of experiences I would like to share in my

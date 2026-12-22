@@ -8,9 +8,9 @@ import {
 import FooterIcon from "./FooterIcon";
 
 const NAV_LINKS: { href: string; label: string }[] = [
-  { href: "#about", label: "About" },
-  { href: "#blog", label: "Blog" },
-  { href: "#portfolio", label: "Portfolio" },
+  { href: "/#about", label: "About" },
+  { href: "/#blog", label: "Blog" },
+  { href: "/#portfolio", label: "Portfolio" },
 ];
 
 const NavBar: React.FC = () => {
@@ -21,7 +21,7 @@ const NavBar: React.FC = () => {
       <div className="flex p-5 w-full h-20 justify-between items-center">
         <div className="flex gap-2 items-center">
           <a
-            href={"#home"}
+            href={"/#home"}
             className="rounded-lg mr-10"
             onClick={() => setIsOpen(false)}
           >
